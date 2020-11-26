@@ -4,5 +4,4 @@ This page contain brief instructions for the constructions of the home-brew ambi
 
 [[Requirements]]
 [[Construction]]
-[[Installation]]
 
