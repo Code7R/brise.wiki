@@ -11,3 +11,7 @@ Prior to soldering the sensor to the uC board, build and flash the firmware to t
 
 * Solder the small pin bar (usually delivered with the TEMT sensor) to the uC board with the insulator towards to the board.
 * Find some spacer (heat-tolerant!) which covers the board with a few mm distance so that you can bring the TEMT sensor onto the pins within soldering distance, and solder it together
+
+# Housing
+
+Be creative! Just make sure that whatever you come up with, the conducting parts of the boards would be properly insulated in all circumstances. One solution might be to use some foam from packaging material, cutting some cave inside, and securing everything with insulating tape. Then mounting this to a pillar of some lamp of to the stand of the monitor on the backside, in a way which has a good straight view on some matte reflecting surface.
